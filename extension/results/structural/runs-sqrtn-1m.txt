@@ -1,0 +1,18 @@
+[1a entrada] k=2 runs=1016 M=9688699 | grau 2: 1015 merges, custo 9688699
+[1a entrada] k=4 runs=1016 M=5134968 | grau 2: 245 merges, custo 390299 | grau 3: 139 merges, custo 424414 | grau 4: 164 merges, custo 4320255
+[1a entrada] k=8 runs=1016 M=3597923 | grau 2: 164 merges, custo 290292 | grau 3: 110 merges, custo 219434 | grau 4: 33 merges, custo 64433 | grau 5: 8 merges, custo 15574 | grau 6: 10 merges, custo 96900 | grau 7: 19 merges, custo 299047 | grau 8: 48 merges, custo 2612243
+[1a entrada] k=16 runs=1016 M=2932075 | grau 2: 59 merges, custo 164749 | grau 3: 50 merges, custo 196716 | grau 4: 59 merges, custo 234693 | grau 5: 42 merges, custo 159550 | grau 6: 26 merges, custo 99103 | grau 7: 12 merges, custo 49524 | grau 8: 4 merges, custo 15879 | grau 9: 1 merges, custo 4024 | grau 10: 2 merges, custo 7837 | grau 16: 17 merges, custo 2000000
+[1a entrada] k=32 runs=1016 M=2204672 | grau 2: 168 merges, custo 158720 | grau 3: 37 merges, custo 37873 | grau 4: 6 merges, custo 6258 | grau 5: 1 merges, custo 929 | grau 6: 1 merges, custo 892 | grau 18: 3 merges, custo 91215 | grau 20: 2 merges, custo 60179 | grau 21: 2 merges, custo 62041 | grau 22: 7 merges, custo 219469 | grau 23: 3 merges, custo 95358 | grau 24: 4 merges, custo 127734 | grau 25: 2 merges, custo 62478 | grau 26: 4 merges, custo 124534 | grau 27: 3 merges, custo 93141 | grau 28: 1 merges, custo 31133 | grau 29: 1 merges, custo 32718 | grau 32: 1 merges, custo 1000000
+[1a entrada] k=64 runs=1016 M=2004322 | grau 2: 17 merges, custo 4136 | grau 3: 1 merges, custo 186 | grau 9: 3 merges, custo 47358 | grau 10: 3 merges, custo 45467 | grau 11: 3 merges, custo 47265 | grau 12: 6 merges, custo 97251 | grau 13: 1 merges, custo 15680 | grau 14: 4 merges, custo 59602 | grau 15: 12 merges, custo 188463 | grau 16: 7 merges, custo 105809 | grau 17: 8 merges, custo 126047 | grau 18: 5 merges, custo 78016 | grau 19: 3 merges, custo 47796 | grau 20: 4 merges, custo 63404 | grau 21: 1 merges, custo 14607 | grau 22: 3 merges, custo 47236 | grau 24: 1 merges, custo 15999 | grau 64: 1 merges, custo 1000000
+[1a entrada] k=128 runs=1016 M=2000056 | grau 2: 1 merges, custo 56 | grau 3: 5 merges, custo 38324 | grau 4: 7 merges, custo 51941 | grau 5: 9 merges, custo 71719 | grau 6: 16 merges, custo 120017 | grau 7: 17 merges, custo 135062 | grau 8: 23 merges, custo 179553 | grau 9: 21 merges, custo 168224 | grau 10: 12 merges, custo 93442 | grau 11: 9 merges, custo 70124 | grau 12: 3 merges, custo 23145 | grau 13: 2 merges, custo 14678 | grau 14: 3 merges, custo 25475 | grau 16: 1 merges, custo 8296 | grau 128: 1 merges, custo 1000000
+[1a entrada] k=256 runs=1016 M=1927753 | grau 2: 40 merges, custo 153700 | grau 3: 49 merges, custo 194631 | grau 4: 58 merges, custo 231666 | grau 5: 43 merges, custo 166615 | grau 6: 22 merges, custo 80856 | grau 7: 17 merges, custo 69394 | grau 8: 2 merges, custo 8296 | grau 9: 4 merges, custo 14758 | grau 10: 2 merges, custo 7837 | grau 256: 1 merges, custo 1000000
+# n=1000000 entrada=runs-sqrtn reps=10 seed=439569436534  runs(media)=1015
+k, M_medio, M/M_2, 1/lg_k, f_k_medio(%), merges_cheios_medio, merges_nao_cheios_medio
+2, 9680755, 1.000, 1.000, 0.00, 1014, 0
+4, 5134230, 0.530, 0.500, 16.08, 164, 382
+8, 3589314, 0.371, 0.333, 25.76, 51, 346
+16, 2934045, 0.303, 0.250, 32.26, 17, 264
+32, 2202504, 0.228, 0.200, 54.60, 1, 238
+64, 2006521, 0.207, 0.167, 50.16, 1, 90
+128, 1998340, 0.206, 0.143, 49.96, 1, 129
+256, 1927048, 0.199, 0.125, 48.10, 1, 238

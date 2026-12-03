@@ -85,3 +85,13 @@ most have further parameters to fine-tune the algorithm.
 * `timsort.h`: C++ port of Timsort from https://github.com/timsort/cpp-TimSort/
 * `trotsort.h`: Simplified version of `timsort.h` without galloping merge.
 * `peeksort.h`: Peeksort as described in Munro & Wild ESA 2018.
+
+### Extension: Multiway Powersort prototypes
+
+The [`extension/`](extension/) directory contains experimental prototypes for
+Multiway Powersort with k-way merging. `mergetree_sim.cpp` simulates merge-tree
+costs, while `kway_proto.cpp` performs the sorting and measures execution time
+for k values from 2 to 256. These programs reuse input generators from `src/`.
+
+For build commands, usage examples, and additional details, see the
+[extension README](extension/README_repo.md).
